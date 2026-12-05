@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build task",
+      "type": "shell",
+      "command": "if (-not (Test-Path build/CMakeCache.txt)) { cmake --preset Debug }; cmake --build build -j24",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
